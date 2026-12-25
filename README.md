@@ -1,6 +1,6 @@
 # Inverting a Pendulum with Q-Learning
  
-### [Project Page](https://rohang9929.github.io/ilqr/) | 
+### [Project Page](https://rohang9929.github.io/q-learning-pendulum/)
 
 
 This was split into 2 parts.
