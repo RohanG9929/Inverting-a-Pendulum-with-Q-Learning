@@ -6,11 +6,11 @@ Teaches a simulated pendulum to swing up and balance upside down. The motor is t
 
 ## Results
 
-**Weaker motor**, control $u \in \{-4,0,4\}$: swings back and forth once, then lifts and balances.
+**Weaker motor** (torque of -4, 0 or 4): swings back and forth once, then lifts and balances.
 
 https://user-images.githubusercontent.com/103215628/211213688-8f4e8968-ff2b-4a1c-97df-1cbd8688c732.mp4
 
-**Stronger motor**, control $u \in \{-5,0,5\}$: gets there faster, in a single swing.
+**Stronger motor** (torque of -5, 0 or 5): gets there faster, in a single swing.
 
 https://user-images.githubusercontent.com/103215628/211213710-167d5bf0-6a40-408e-b888-01766fe2215b.mp4
 
